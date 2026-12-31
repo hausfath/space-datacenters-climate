@@ -32,7 +32,7 @@
   "long_subtitle": "Radiative forcing (W/m2) from particles left by reentering satellites in the 100GW-a-year case, scattering plus infrared. Lines are medians and shading the 5-95% range. In 2050: -0.33W/m2 if compact, +0.06W/m2 if open aggregates.",
   "source": "Carbon Brief analysis; Maloney et al. (2025); Vattioni et al. (2025)",
   "subtitle": "Radiative forcing from reentry particles, W/m2, 2030-2100.",
-  "caption": "Forcing is scaled from studies of injecting 1-16Mt of alumina a year for geoengineering; the debris here enters higher, at different sizes, and would need about as much sulphuric acid as the stratosphere receives each year, a regime no model has simulated. Sunlight absorbed by the particles is not included."
+  "caption": "Forcing is scaled from studies of injecting 1-16Mt of alumina a year for geoengineering; the debris here enters higher, at different sizes, and would need about as much sulfuric acid as the stratosphere receives each year, a regime no model has simulated. Sunlight absorbed by the particles is not included."
  },
  "06_ozone": {
   "title": "Ozone losses could range from 1% to 25% with clean engines",

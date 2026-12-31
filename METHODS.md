@@ -232,5 +232,5 @@ Temperature uses [FaIR](https://docs.fairmodel.net/) v2.2.4 with the [fair-calib
 - Satellite mass, power and array size are SpaceX's own published figures for a design that has not flown.
 - Many launch inputs are assumptions, as marked in the tables above.
 - Not included: soot in the lower atmosphere, the effect of water vapor on ozone and mesospheric clouds, ground stations and launch-site construction, launch failures, propellant to reach disposal orbits, and changes in sky brightness from the satellites themselves.
-- Taken from secondary reports and not from the original documents: the satellite life in SpaceX's application (PCMag) and the 4,000kg satellite limit (Wccftech). The upper end of the battery range is from the abstract of Llamas-Orozco et al. (2023).
+- Taken from secondary reports and not from the original documents: the satellite life in SpaceX's application (PCMag), the 2050 solar value from Pehl et al. (2017) (Carbon Brief), the low end of the water vapor forcing range, and the 4,000kg satellite limit (Wccftech). The upper end of the battery range is from the abstract of Llamas-Orozco et al. (2023).
 - The harmonized lifecycle review used for solar, storage and backup is not yet published.

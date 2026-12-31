@@ -200,7 +200,7 @@ def fig_particles(A):
     cb.finish(fig, "05_particle_forcing", title, sub, SRC + "; Maloney et al. (2025); Vattioni et al. (2025)")
     write_csv("05_particle_forcing", hdr, list(zip(*rows)))
     cb.write_meta("05_particle_forcing", title, "Radiative forcing from reentry particles, W/m2, 2030-2100.", "Carbon Brief analysis; Maloney et al. (2025); Vattioni et al. (2025)",
-                  "Forcing is scaled from studies of injecting 1-16Mt of alumina a year for geoengineering; the debris here enters higher, at different sizes, and would need about as much sulphuric acid as the stratosphere receives each year, a regime no model has simulated. Sunlight absorbed by the particles is not included.")
+                  "Forcing is scaled from studies of injecting 1-16Mt of alumina a year for geoengineering; the debris here enters higher, at different sizes, and would need about as much sulfuric acid as the stratosphere receives each year, a regime no model has simulated. Sunlight absorbed by the particles is not included.")
 
 
 # ------------------------------------------------------------------ 6. ozone channels
