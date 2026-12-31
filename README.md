@@ -2,7 +2,20 @@
 
 Code and data for an analysis of what launching 100 gigawatts of computing capacity to orbit every year, SpaceX's stated goal, would mean for greenhouse gas emissions, stratospheric ozone and global temperature. The analysis was carried out by Zeke Hausfather for Carbon Brief.
 
-**Methodology page:** [hausfath.github.io/space-datacenters-climate](https://hausfath.github.io/space-datacenters-climate/) (the same text is in [METHODS.md](METHODS.md))
+## Methodology: [read METHODS.md](METHODS.md)
+
+**[METHODS.md](METHODS.md) is the full methodology for the Carbon Brief article.** It sets out the results with their uncertainty ranges, every input with its source or a note that it is an assumption, the checks and the limitations. Main sections:
+
+- [Main results](METHODS.md#main-results) and [sensitivity of the orbital figure](METHODS.md#sensitivity-of-the-orbital-figure)
+- [Deployment scenario](METHODS.md#deployment-scenario), [launch](METHODS.md#launch) and [manufacturing](METHODS.md#manufacturing)
+- [Ground-based options](METHODS.md#ground-based-options)
+- [Launch soot and ozone](METHODS.md#launch-soot-and-ozone) and [reentry particles](METHODS.md#reentry-particles)
+- [Temperature](METHODS.md#temperature)
+- [Checks](METHODS.md#checks) and [limitations](METHODS.md#limitations)
+
+The same text is also available as a [web page](https://hausfath.github.io/space-datacenters-climate/).
+
+## Headline result
 
 In the central case, orbital computing emits 74 (52-110) gCO2e per kWh of computing load for hardware built in 2045. The ozone and temperature results extrapolate published simulations by up to two orders of magnitude and are indicative only.
 
