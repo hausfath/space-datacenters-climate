@@ -4,7 +4,7 @@ Code and data for an analysis of what launching 100 gigawatts of computing capac
 
 ## Methodology: [read METHODS.md](METHODS.md)
 
-**[METHODS.md](METHODS.md) is the full methodology for the Carbon Brief article.** It sets out the results with their uncertainty ranges, every input with its source or a note that it is an assumption, the checks and the limitations. Main sections:
+**[METHODS.md](METHODS.md) is the full methodology for the Carbon Brief article.** It sets out the results with their uncertainty ranges, the inputs and their sources, with assumptions marked, the checks and the limitations. Main sections:
 
 - [Main results](METHODS.md#main-results) and [sensitivity of the orbital figure](METHODS.md#sensitivity-of-the-orbital-figure)
 - [Deployment scenario](METHODS.md#deployment-scenario), [launch](METHODS.md#launch) and [manufacturing](METHODS.md#manufacturing)

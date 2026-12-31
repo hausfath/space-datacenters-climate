@@ -17,6 +17,8 @@ KB = 1.381e-23
 
 # ---------------------------------------------------------------- priors
 # Each entry: (distribution, low, high). 'U' uniform, 'LU' log-uniform.
+# Not used in the published results: f_ablate and f_al (particle yields come from data/composition.csv), ei_bc and payload.
+# scripts/atmos.py replaces f_oxid and nox_coef. The unused draws are kept so the random sequence does not change.
 PRIORS = dict(
     f_ablate=("U", 0.65, 1.00),      # Schulz+ 2025; Barker+ 2024
     f_al=("U", 0.20, 0.46),          # Schulz+ 2025 36%; archetype A 46%; ODC hardware unknown
