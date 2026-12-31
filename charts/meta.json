@@ -1,0 +1,69 @@
+{
+ "01_scale": {
+  "title": "SpaceX's goal is five times today's global data center capacity",
+  "long_subtitle": "Orbital computing capacity (gigawatts) if SpaceX launched 100GW a year from 2040, with each satellite replaced after five years. The build-up follows the milestone schedule in its FCC filing. Dashed lines show data center capacity on the ground.",
+  "source": "SpaceX filings and statements; FCC; IEA; Carbon Brief analysis",
+  "subtitle": "Orbital data center capacity, gigawatts of IT load, 2026-2075.",
+  "caption": "Dashed lines show global data center capacity in 2024 and the IEA base-case projection for 2030 (IEA, Energy and AI, 2025)."
+ },
+ "02_launches": {
+  "title": "100GW a year would require around 21,000 Starship launches",
+  "long_subtitle": "Launches per year needed to launch 100GW of computing a year, for three readings of SpaceX's stated satellite mass per kilowatt of computing. Assumes 65 tonnes delivered per launch, with all satellites in sun-synchronous orbit.",
+  "source": "FAA; SpaceX; Carbon Brief analysis",
+  "subtitle": "Launches per year, 2046-2055 average.",
+  "caption": "Assumes 65 tonnes delivered per launch, with all satellites in sun-synchronous orbit."
+ },
+ "03_lifecycle": {
+  "title": "Orbital data centers emit far less than gas-powered ones",
+  "long_subtitle": "Lifecycle greenhouse gas emissions per kilowatt-hour of computing (gCO2e/kWh), greenhouse gases only. Bars show medians and lines the 5-95% range. The orbital bar uses SpaceX's current design mass (13kg/kW) and its range also spans the company's 10kg/kW target and a 19kg/kW reading. Hardware built in 2045. Orbital results use a five-year satellite life (range 3-8 years) and exclude soot, reentry and ozone effects.",
+  "source": "Carbon Brief analysis; NREL; FAA; Ember; published lifecycle studies",
+  "subtitle": "Lifecycle greenhouse gas emissions, gCO2e per kWh of IT load, for hardware built in 2045. Medians and 5-95% ranges. The orbital range spans satellite masses of 10-19kg/kW.",
+  "caption": "The backup case meets a constant load with 10% of electricity from gas. The low-carbon grid uses the 2025 carbon intensity of electricity in France, with a range from Norway to Finland. Emissions use 100-year global warming potentials. Ground options include a power usage effectiveness of 1.2 (1.1-1.4)."
+ },
+ "04_emissions": {
+  "title": "A 500GW orbital fleet would emit around 290MtCO2e a year",
+  "long_subtitle": "Annual greenhouse gas emissions (GtCO2e) from launching and replacing a 500GW orbital fleet at SpaceX's current design mass, against serving the same computing on the ground. Cumulative CO2 to 2100: orbit 16Gt, low-carbon grid 15Gt, mix 26Gt, gas 111Gt.",
+  "source": "Carbon Brief analysis",
+  "subtitle": "Greenhouse gas emissions, GtCO2e per year, medians, 2030-2100.",
+  "caption": "The decarbonizing mix assumes gas supplies 60% of ground data center power in 2030, falling to 10% by 2060, with the rest from solar and storage. The low-carbon grid uses the 2025 carbon intensity of electricity in France. Methane converted at a 100-year global warming potential of 29.8."
+ },
+ "05_particle_forcing": {
+  "title": "Satellite reentry particles could cool or warm the planet",
+  "long_subtitle": "Radiative forcing (W/m2) from particles left by reentering satellites in the 100GW-a-year case, scattering plus infrared. Lines are medians and shading the 5-95% range. In 2050: -0.33W/m2 if compact, +0.06W/m2 if open aggregates.",
+  "source": "Carbon Brief analysis; Maloney et al. (2025); Vattioni et al. (2025)",
+  "subtitle": "Radiative forcing from reentry particles, W/m2, 2030-2100.",
+  "caption": "Forcing is scaled from studies of injecting 1-16Mt of alumina a year for geoengineering; the debris here enters higher, at different sizes, and would need about as much sulphuric acid as the stratosphere receives each year, a regime no model has simulated. Sunlight absorbed by the particles is not included."
+ },
+ "06_ozone": {
+  "title": "Ozone losses could range from 1% to 25% with clean engines",
+  "long_subtitle": "Loss of the global ozone column in 2050 (%), by separate effect and combined, in the 100GW-a-year case. Dots are medians and bars the 5-95% range. In the combined bars, the share of bare surface depends on the acid available to coat the particles. Dashed lines show depletion today and at its early-1990s peak (WMO, 2026).",
+  "source": "Carbon Brief analysis; Maloney et al; Tsigaridis et al; Vattioni et al; WMO",
+  "subtitle": "Loss of global ozone column in 2050, percent, by effect and combined. Medians and 5-95% ranges.",
+  "caption": "WMO benchmarks are near-global (60S-60N) relative to 1964-1980. Surface-chemistry results apply only if particles are bare, and lie beyond any published simulation; the coated case in the combined bar is a judgment (0.5-5% in the larger case), not a calculation. The combined bar treats effects as independent fractional losses; no model has simulated them together, and the two bare-surface chemistries are weighted equally, and the bare share is set by the acid film the stratospheric sulfur supply could provide. Heating by reentry particles is not shown as its sign is uncertain."
+ },
+ "07_soot_curve": {
+  "title": "Ozone loss from launches depends on rocket soot emissions",
+  "long_subtitle": "Ozone loss from launch soot in 2050 (%) against the soot produced per kilogram of propellant, using two published model fits (shaded range). In the 100GW-a-year case, soot alone removes 1% of global ozone at 0.2g/kg and 5% at 1.4g/kg. Hatching marks results beyond the largest published simulation.",
+  "source": "Carbon Brief analysis; Maloney et al; Tsigaridis et al; Callsen et al; WMO",
+  "subtitle": "Loss of global ozone column from launch soot, percent, against soot emission index, g/kg.",
+  "caption": "An engine analysis prepared for SpaceX predicts no soot; no measurement exists. A chemistry-only model (Ma, 2025) finds a small ozone increase from methane-rocket soot."
+ },
+ "09_temperature_net": {
+  "title": "Net temperature effect in 2100 ranges from -0.18\u00b0C to +0.02\u00b0C",
+  "long_subtitle": "Change in global average surface temperature (\u00b0C) against a world with no such data centers, with all effects combined and clean engines, for two assumptions about reentry particles (medians; shading 5-95%). Ground options serving the same computing shown for comparison.",
+  "source": "Carbon Brief analysis using the FaIR climate model",
+  "subtitle": "Change in global mean surface temperature, \u00b0C, all effects combined, 2030-2100. Medians and 5-95% ranges, assuming clean engines.",
+  "caption": "Cooling from reentry particles is an unintended side effect that comes with ozone loss and stratospheric heating, and fades over a few decades if launches stop."
+ },
+ "10_temperature_stop": {
+  "title": "If launches stop, most of the cooling disappears within 15 years",
+  "long_subtitle": "Change in global average surface temperature (\u00b0C) in the 100GW-a-year case with compact particles and clean engines, if launches continue or stop in 2060. After a stop the combined effect goes from -0.14\u00b0C in 2060 to -0.03\u00b0C in 2075 and -0.01\u00b0C in 2100; greenhouse gas warming alone is +0.002\u00b0C in 2100.",
+  "source": "Carbon Brief analysis using the FaIR climate model",
+  "subtitle": "Change in global mean surface temperature, \u00b0C, with and without a stop to launches in 2060. Compact particles and clean engines.",
+  "caption": "Shading shows the 5-95% range for the stop case."
+ },
+ "_refs": {
+  "dc_2024_gw": 100.0,
+  "dc_2030_gw": 225.0
+ }
+}

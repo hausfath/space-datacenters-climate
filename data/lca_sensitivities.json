@@ -1,0 +1,82 @@
+{
+ "headline": [
+  52.0,
+  74.0,
+  109.9
+ ],
+ "zero-carbon electricity for oxygen and all-electric liquefaction": [
+  47.9,
+  67.9,
+  100.4
+ ],
+ "plus all manufacturing emissions halved (satellite, rocket, computing)": [
+  32.8,
+  47.3,
+  71.2
+ ],
+ "upgraded 6,750 t vehicle, same payload": [
+  58.4,
+  83.7,
+  125.1
+ ],
+ "100 t delivered per launch (SpaceX design claim)": [
+  44.8,
+  61.8,
+  89.1
+ ],
+ "half in 30-degree shells, with eclipse penalty": [
+  77.7,
+  109.3,
+  160.5
+ ],
+ "half in 30-degree shells, no eclipse penalty": [
+  50.7,
+  70.5,
+  102.7
+ ],
+ "hardware built in 2040": [
+  52.9,
+  75.2,
+  111.4
+ ],
+ "hardware built in 2050": [
+  51.0,
+  72.7,
+  108.3
+ ],
+ "half in 30-degree shells, 4,000 kg satellite cap": [
+  66.2,
+  92.1,
+  134.2
+ ],
+ "satellites at the 4,000 kg cap": [
+  72.9,
+  105.1,
+  158.3
+ ],
+ "solar in 2050 at 300 kgCO2e/kW": [
+  47.7,
+  68.2,
+  101.7
+ ],
+ "solar in 2050 at 200 kgCO2e/kW": [
+  45.8,
+  65.7,
+  98.4
+ ],
+ "batteries at today's footprint": [
+  52.8,
+  75.1,
+  111.5
+ ],
+ "array rated in space sunlight": [
+  49.6,
+  70.8,
+  105.4
+ ],
+ "orbital panels counted as modules only": [
+  46.1,
+  66.1,
+  99.0
+ ]
+}

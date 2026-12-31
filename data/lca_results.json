@@ -1,0 +1,304 @@
+{
+ "n": 40000,
+ "space": {
+  "Orbit, company design mass (headline)": {
+   "total": {
+    "p5": 52.0,
+    "p50": 74.0,
+    "p95": 109.9
+   },
+   "parts": {
+    "launch_combustion": 16.2,
+    "launch_ch4": 8.9,
+    "launch_propellant_supply": 7.4,
+    "launch_vehicle": 5.4,
+    "mfg_array": 17.4,
+    "mfg_battery": 1.4,
+    "mfg_hardware": 5.2,
+    "it": 11.1
+   },
+   "mass_kg_per_kw": {
+    "p5": 13.3,
+    "p50": 13.3,
+    "p95": 13.3
+   },
+   "radiator_kg_per_kw": {
+    "p5": 6.7,
+    "p50": 9.9,
+    "p95": 14.1
+   },
+   "launch_kgco2e_per_kg": {
+    "p5": 83.9,
+    "p50": 109.2,
+    "p95": 157.4
+   },
+   "p_below": {
+    "Gas, combined cycle": 1.0,
+    "Gas, on-site turbines and engines": 1.0,
+    "Solar plus storage": 0.025,
+    "Nuclear": 0.0,
+    "Low-carbon grid": 0.319
+   }
+  },
+  "Orbit, company prospectus target": {
+   "total": {
+    "p5": 44.5,
+    "p50": 63.0,
+    "p95": 93.0
+   },
+   "parts": {
+    "launch_combustion": 12.1,
+    "launch_ch4": 6.7,
+    "launch_propellant_supply": 5.6,
+    "launch_vehicle": 4.1,
+    "mfg_array": 17.4,
+    "mfg_battery": 1.4,
+    "mfg_hardware": 3.9,
+    "it": 11.1
+   },
+   "mass_kg_per_kw": {
+    "p5": 10.0,
+    "p50": 10.0,
+    "p95": 10.0
+   },
+   "radiator_kg_per_kw": {
+    "p5": 6.7,
+    "p50": 9.9,
+    "p95": 14.1
+   },
+   "launch_kgco2e_per_kg": {
+    "p5": 83.9,
+    "p50": 109.2,
+    "p95": 157.4
+   },
+   "p_below": {
+    "Gas, combined cycle": 1.0,
+    "Gas, on-site turbines and engines": 1.0,
+    "Solar plus storage": 0.116,
+    "Nuclear": 0.0,
+    "Low-carbon grid": 0.551
+   }
+  },
+  "Orbit, company design, peak-power reading": {
+   "total": {
+    "p5": 64.6,
+    "p50": 92.7,
+    "p95": 138.9
+   },
+   "parts": {
+    "launch_combustion": 23.1,
+    "launch_ch4": 12.7,
+    "launch_propellant_supply": 10.6,
+    "launch_vehicle": 7.7,
+    "mfg_array": 17.4,
+    "mfg_battery": 1.4,
+    "mfg_hardware": 7.4,
+    "it": 11.1
+   },
+   "mass_kg_per_kw": {
+    "p5": 19.0,
+    "p50": 19.0,
+    "p95": 19.0
+   },
+   "radiator_kg_per_kw": {
+    "p5": 6.7,
+    "p50": 9.9,
+    "p95": 14.1
+   },
+   "launch_kgco2e_per_kg": {
+    "p5": 83.9,
+    "p50": 109.2,
+    "p95": 157.4
+   },
+   "p_below": {
+    "Gas, combined cycle": 1.0,
+    "Gas, on-site turbines and engines": 1.0,
+    "Solar plus storage": 0.001,
+    "Nuclear": 0.0,
+    "Low-carbon grid": 0.088
+   }
+  }
+ },
+ "ground": {
+  "Gas, combined cycle": {
+   "p5": 544.3,
+   "p50": 604.5,
+   "p95": 675.3
+  },
+  "Gas, on-site turbines and engines": {
+   "p5": 779.1,
+   "p50": 918.5,
+   "p95": 1093.6
+  },
+  "Solar plus storage": {
+   "p5": 41.2,
+   "p50": 47.8,
+   "p95": 56.0
+  },
+  "Nuclear": {
+   "p5": 19.3,
+   "p50": 26.6,
+   "p95": 33.6
+  },
+  "Low-carbon grid": {
+   "p5": 52.2,
+   "p50": 65.5,
+   "p95": 80.5
+  }
+ },
+ "checks": {
+  "pv_kgco2e_per_kw": {
+   "2026": {
+    "p5": 606.5,
+    "p50": 666.5,
+    "p95": 758.8
+   },
+   "2040": {
+    "p5": 528.4,
+    "p50": 589.1,
+    "p95": 662.1
+   },
+   "2045": {
+    "p5": 486.7,
+    "p50": 557.7,
+    "p95": 646.1
+   },
+   "2050": {
+    "p5": 439.4,
+    "p50": 527.3,
+    "p95": 635.8
+   }
+  },
+  "ground_solar_by_year": {
+   "2026": {
+    "p5": 54.6,
+    "p50": 62.4,
+    "p95": 71.8
+   },
+   "2040": {
+    "p5": 45.1,
+    "p50": 51.7,
+    "p95": 59.7
+   },
+   "2045": {
+    "p5": 41.2,
+    "p50": 47.8,
+    "p95": 56.0
+   },
+   "2050": {
+    "p5": 36.9,
+    "p50": 43.9,
+    "p95": 52.6
+   }
+  },
+  "ground_solar_firmed": {
+   "solar, 90% clean, gas backup": {
+    "p5": 84.4,
+    "p50": 95.0,
+    "p95": 108.4,
+    "p_orbit_below": 0.84
+   },
+   "wind and solar, 90% clean, gas backup": {
+    "p5": 69.0,
+    "p50": 75.5,
+    "p95": 83.4,
+    "p_orbit_below": 0.54
+   }
+  },
+  "battery_ratio": {
+   "2026": {
+    "p5": 100.0,
+    "p50": 100.0,
+    "p95": 100.0
+   },
+   "2045": {
+    "p5": 43.6,
+    "p50": 55.2,
+    "p95": 65.3
+   },
+   "2050": {
+    "p5": 28.8,
+    "p50": 43.4,
+    "p95": 56.1
+   }
+  },
+  "ground_solar_by_2050_footprint": {
+   "200": {
+    "no backup": {
+     "p5": 30.8,
+     "p50": 35.2,
+     "p95": 40.3
+    },
+    "solar, 90% clean, gas backup": {
+     "p5": 74.7,
+     "p50": 83.6,
+     "p95": 94.9
+    },
+    "wind and solar, 90% clean, gas backup": {
+     "p5": 64.9,
+     "p50": 70.9,
+     "p95": 78.1
+    }
+   },
+   "300": {
+    "no backup": {
+     "p5": 34.2,
+     "p50": 39.0,
+     "p95": 44.6
+    },
+    "solar, 90% clean, gas backup": {
+     "p5": 77.7,
+     "p50": 87.1,
+     "p95": 98.8
+    },
+    "wind and solar, 90% clean, gas backup": {
+     "p5": 66.2,
+     "p50": 72.3,
+     "p95": 79.7
+    }
+   },
+   "500": {
+    "no backup": {
+     "p5": 41.0,
+     "p50": 46.6,
+     "p95": 53.3
+    },
+    "solar, 90% clean, gas backup": {
+     "p5": 83.8,
+     "p50": 93.9,
+     "p95": 106.6
+    },
+    "wind and solar, 90% clean, gas backup": {
+     "p5": 68.7,
+     "p50": 75.1,
+     "p95": 82.8
+    }
+   }
+  },
+  "eclipse_minutes_dawn_dusk": {
+   "500": 22.7,
+   "750": 17.8,
+   "1002": 13.0
+  },
+  "battery_kwh_per_kw": 1.44,
+  "per_launch_t_median": 7678,
+  "delivered_t_median": 70.2,
+  "rank_corr_with_total": {
+   "life": -0.85,
+   "cf_space": -0.18,
+   "payload_sso": -0.39,
+   "vol": -0.02,
+   "hw_kg": 0.08,
+   "veh_kg": 0.06,
+   "grid": 0.07,
+   "leak": 0.05,
+   "it_t_per_kw": 0.08,
+   "r_areal": 0.01,
+   "r_t_rad": -0.0,
+   "m_array": -0.01,
+   "m_battery": -0.0,
+   "struct": -0.0,
+   "pv_kwp": 0.09
+  }
+ }
+}

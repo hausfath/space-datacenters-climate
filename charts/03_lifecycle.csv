@@ -1,0 +1,7 @@
+option,median,p5,p95,ground,launch,manufacturing,computing
+"Gas, on-site turbines and engines",918.5,779.1,1093.6,918.5,0,0,0
+"Gas, combined cycle",604.5,544.3,675.3,604.5,0,0,0
+"Solar and storage, 10% gas backup",95.0,84.4,108.4,95.0,0,0,0
+Orbital data center,74.0,44.5,138.9,0,38.4,24.3,11.3
+"Low-carbon grid, as in France today",65.5,52.2,80.5,65.5,0,0,0
+Nuclear,26.6,19.3,33.6,26.6,0,0,0

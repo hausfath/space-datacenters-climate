@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orbital data centers: methodology</title>
+<meta name="description" content="Methods, inputs, results and code for an analysis of the climate and ozone effects of orbital data centers.">
+<meta property="og:title" content="Climate and ozone effects of orbital data centers: methodology"><meta property="og:type" content="article">
+<meta property="og:description" content="Methods, inputs, results and code.">
+<meta property="og:url" content="https://hausfath.github.io/space-datacenters-climate/"><meta property="og:image" content="https://hausfath.github.io/space-datacenters-climate/figures/03_lifecycle.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#11181e);--ink:light-dark(#14202b,#eef2f5);--mute:light-dark(#55616c,#a3b0ba);--line:light-dark(#dfe4e8,#2b3640);--blue:light-dark(#0b5a9c,#7db4f0);--zone:light-dark(#f4f7f9,#18232d)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.wrap{max-width:1140px;margin:auto;padding:clamp(22px,4vw,48px) max(4vw,16px) 64px}
+header{border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:26px}
+h1{font-size:clamp(30px,4.4vw,44px);line-height:1.08;font-weight:600;margin:0 0 12px;max-width:30ch;text-wrap:balance}
+h2{font-size:28px;line-height:1.15;font-weight:600;margin:48px 0 10px}h2:first-child{margin-top:0}
+h3{font-size:20px;line-height:1.25;font-weight:600;margin:30px 0 8px}
+p,ul{margin:0 0 14px;max-width:70ch}ul{padding-left:20px}li{margin-bottom:6px}a{color:var(--blue);text-underline-offset:2px}
+.links{display:flex;flex-wrap:wrap;gap:6px 22px;margin:14px 0 0;font-weight:500}
+nav h2{font-size:16px;margin:0 0 8px;color:var(--mute);font-weight:500}nav ul{list-style:none;padding:0;margin:0}nav li{margin:0}nav a{display:block;padding:5px 0;text-decoration:none}nav a:hover{text-decoration:underline}
+nav{margin-bottom:32px}
+@media(min-width:980px){.cols{display:grid;grid-template-columns:200px minmax(0,1fr);gap:52px}nav{position:sticky;top:24px;align-self:start;font-size:16px}}
+.scroll{overflow-x:auto;margin:0 0 20px}table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.4}
+th,td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid var(--line)}th{font-weight:600;border-bottom:1.5px solid var(--ink)}
+.num{max-width:760px}.num td,.num th{font-variant-numeric:tabular-nums}.num td:nth-child(n+2),.num th:nth-child(n+2){text-align:right;white-space:nowrap;padding:8px 0 8px 14px}
+.inp{min-width:680px}.inp td:first-child{width:24%}.inp td:nth-child(2),.inp td:nth-child(3){width:17%}
+figure{margin:24px 0 28px;max-width:860px}img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line)}
+figcaption{font-size:15px;line-height:1.45;color:var(--mute);margin-top:8px;max-width:80ch}
+sub,sup{font-size:.72em;line-height:0}code{font-size:.9em;background:var(--zone);padding:1px 5px;border-radius:3px;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+</style></head>
+<body><div class="wrap">
+<header><h1>Climate and ozone effects of orbital data centers: methodology</h1>
+<p>Methods, inputs, results and code for an analysis of what launching 100 gigawatts of computing capacity to orbit every year would mean for greenhouse gas emissions, stratospheric ozone and global temperature. By Zeke Hausfather, for Carbon Brief.</p>
+<div class="links"><a href="https://github.com/hausfath/space-datacenters-climate">Code and data on GitHub</a><a href="https://github.com/hausfath/space-datacenters-climate#running-the-code">How to run it</a><a href="https://github.com/hausfath/space-datacenters-climate/tree/main/charts">Chart data (CSV)</a></div></header>
+<div class="cols"><nav aria-label="Contents"><h2>Contents</h2><ul>{{toc}}</ul></nav>
+<main>
+{{body}}
+</main></div></div></body></html>

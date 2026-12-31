@@ -1,0 +1,4 @@
+scenario,mass_case,launches_per_year,mass_to_orbit_Mt_per_year,label
+100GW_per_year,company_target,15385,1.0,Prospectus target (10kg/kW)
+100GW_per_year,company_design,20513,1.33,Current design (13kg/kW)
+100GW_per_year,company_peak,29304,1.9,"Design, if rated at peak power (19kg/kW)"

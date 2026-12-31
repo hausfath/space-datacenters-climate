@@ -1,0 +1,3 @@
+-r requirements.txt
+pandas
+fair==2.2.4

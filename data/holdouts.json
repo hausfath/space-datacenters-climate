@@ -1,0 +1,101 @@
+{
+ "soot": {
+  "fit_low_two": {
+   "a": 0.478,
+   "b": 0.865,
+   "predicted_100": 25.6,
+   "published_100": 20.0,
+   "error_pct": 28
+  },
+  "maloney_fit_on_tsigaridis": {
+   "8.4": {
+    "pred": 3.1,
+    "pub": 2.0,
+    "error_pct": 54
+   },
+   "84.0": {
+    "pred": 17.7,
+    "pub": 13.0,
+    "error_pct": 36
+   }
+  },
+  "tsigaridis_fit_on_maloney": {
+   "10": {
+    "pred": 2.3,
+    "pub": 3.5,
+    "error_pct": -34
+   },
+   "30": {
+    "pred": 5.7,
+    "pub": 9.05,
+    "error_pct": -37
+   },
+   "100": {
+    "pred": 15.0,
+    "pub": 20.0,
+    "error_pct": -25
+   }
+  }
+ },
+ "surface": [
+  {
+   "case": "240 nm, 4 Tg/yr (burden 4.6 Tg, stated)",
+   "area_m2": 14600000000000.0,
+   "predicted_pct": [
+    1.43,
+    1.47,
+    1.5
+   ],
+   "published_pct": 3.7,
+   "published_over_predicted": 2.5
+  },
+  {
+   "case": "80 nm, 1 Tg/yr (burden not stated; 1.0 Tg assumed)",
+   "area_m2": 9490000000000.0,
+   "predicted_pct": [
+    1.16,
+    1.12,
+    1.09
+   ],
+   "published_pct": 5.0,
+   "published_over_predicted": 4.5
+  },
+  {
+   "case": "80 nm, 1 Tg/yr (burden not stated; 1.5 Tg assumed)",
+   "area_m2": 14200000000000.0,
+   "predicted_pct": [
+    1.42,
+    1.45,
+    1.48
+   ],
+   "published_pct": 5.0,
+   "published_over_predicted": 3.5
+  }
+ ],
+ "surface_like_for_like": [
+  {
+   "case": "240 nm, 4 Tg/yr (burden 4.6 Tg, stated)",
+   "predicted_pct": [
+    2.4,
+    5.4
+   ],
+   "published_pct": 3.7
+  },
+  {
+   "case": "80 nm, 1 Tg/yr (burden not stated; 1.0 Tg assumed)",
+   "predicted_pct": [
+    1.9,
+    4.4
+   ],
+   "published_pct": 5.0
+  },
+  {
+   "case": "80 nm, 1 Tg/yr (burden not stated; 1.5 Tg assumed)",
+   "predicted_pct": [
+    2.4,
+    5.4
+   ],
+   "published_pct": 5.0
+  }
+ ]
+}
