@@ -43,10 +43,10 @@
  },
  "07_soot_curve": {
   "title": "Ozone loss from launches depends on rocket soot emissions",
-  "long_subtitle": "Ozone loss from launch soot in 2050 (%) against the soot produced per kilogram of propellant, using two published model fits (shaded range). In the 100GW-a-year case, soot alone removes 1% of global ozone at 0.2g/kg and 5% at 1.4g/kg. Lighter shading, above 1.7g/kg, marks more soot than published studies have simulated.",
+  "long_subtitle": "Ozone loss from launch soot in 2050 (%) against the soot produced per kilogram of propellant, with the range (shading) between estimates based on two published studies. In the 100GW-a-year case, soot alone removes 1% of global ozone at 0.2g/kg and 5% at 1.4g/kg. Above 1.7g/kg, there is more soot than either study simulated.",
   "source": "Carbon Brief analysis; Maloney et al; Tsigaridis et al; Callsen et al; Marais and Barker; WMO",
   "subtitle": "Loss of global ozone column in 2050, percent, by grams of soot per kg of propellant.",
-  "caption": "Lighter shading, above 1.7g/kg, marks launch soot of more than 100,000 tonnes a year, the largest amount in the published simulations used. An engine analysis prepared for SpaceX predicts no soot; no measurement exists. A chemistry-only model (Ma, 2025) finds a small ozone increase from methane-rocket soot."
+  "caption": "Shading is the range between estimates based on Maloney et al. (2022) and Tsigaridis et al. (2024). Above 1.7g/kg, launch soot exceeds 100,000 tonnes a year, the largest amount either study simulated. An engine analysis prepared for SpaceX predicts no soot; no measurement exists. A chemistry-only model (Ma, 2025) finds a small ozone increase from methane-rocket soot."
  },
  "09_temperature_net": {
   "title": "Net temperature effect in 2100 ranges from -0.18\u00b0C to +0.02\u00b0C",

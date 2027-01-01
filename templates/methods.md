@@ -127,7 +127,7 @@ No measurement of soot from a methane rocket engine has been published. Two rang
 
 Capping the range at 2.5g/kg is a judgment. Tsigaridis et al. (2024) assume 7.5g/kg, a quarter of the value commonly used for kerosene engines. Running the range up to 7.5g/kg instead, soot alone would remove {{wide_soot}} of global ozone in 2050 and the combined loss with open particles would be {{wide_total}}.
 
-Soot alone would remove 1% of global ozone in 2050 at {{be1}}g/kg, 2% at {{be2}}g/kg and 5% at {{be5}}g/kg. Above {{soot_end}}g/kg, launch soot passes 100,000 tonnes a year, the largest amount in the simulations the fits are based on, so losses are extrapolated (lighter shading in the figure). This applies to {{beyond_proxy}}% of draws in the higher-soot range.
+Soot alone would remove 1% of global ozone in 2050 at {{be1}}g/kg, 2% at {{be2}}g/kg and 5% at {{be5}}g/kg. Above {{soot_end}}g/kg, launch soot passes 100,000 tonnes a year, the largest amount in the simulations the fits are based on, so losses are extrapolated. This applies to {{beyond_proxy}}% of draws in the higher-soot range.
 
 A chemistry-only model without the heating effect of soot ([Ma, 2025](https://hdl.handle.net/1721.1/162406)) finds a small ozone increase from methane-rocket soot, a tenth or less of these losses. It is not netted off.
 

@@ -242,14 +242,13 @@ def fig_soot(A):
     fig, ax = cb.new_fig(top=0.78)
     run = A["runs"][f"{HEAD}|{MASS}|continue"]; u = run["soot_gg_per_unit_ei_2050"]; sim = 100.0 / u      # sim: g/kg at the largest published simulation, 100 Gg a year
     end = round(P.MARAIS_BARKER_SOOT_G_PER_KG, 1)
-    ei = np.unique(np.append(np.linspace(0, end, 251), sim)); E = ei * u; ok = ei <= sim; far = ei >= sim
+    ei = np.unique(np.append(np.linspace(0, end, 251), sim)); E = ei * u
     fit = lambda E, a, b: a * E ** b / 300 * 100
     lo, hi = fit(E, 0.36, 0.81), fit(E, 0.61, 0.76); mid = 0.5 * (lo + hi)
     hdr = ["soot_index_g_per_kg", f"{HEAD}_loss_pct_low_fit", f"{HEAD}_loss_pct_high_fit", f"{HEAD}_soot_Gg_per_year"]
     rows = [list(np.round(ei, 4)), list(np.round(lo, 3)), list(np.round(hi, 3)), list(np.round(E, 2))]
     ax.axvspan(0.02, 0.6, color=GRID, alpha=0.6, lw=0, zorder=0)
-    ax.fill_between(ei[ok], lo[ok], hi[ok], color=RED, alpha=0.30, lw=0); ax.fill_between(ei[far], lo[far], hi[far], color=RED, alpha=0.12, lw=0)
-    ax.plot(ei[ok], mid[ok], color=RED, lw=2.4); ax.plot(ei[far], mid[far], color=RED, lw=2.4, ls=(0, (4, 2)))
+    ax.fill_between(ei, lo, hi, color=RED, alpha=0.30, lw=0); ax.plot(ei, mid, color=RED, lw=2.4)
     ax.text(0.31, 9.8, "Clean-engine range", fontsize=10.5, color=MUTED, ha="center", va="top")
     ax.axvline(0.6, color=MUTED, lw=1, ls=":"); ax.text(0.63, 9.8, "Model with\nfilm cooling", fontsize=10.5, color=MUTED, va="top", linespacing=1.05)
     ax.axvline(end, color=MUTED, lw=1, ls=":"); ax.text(end - 0.03, 9.8, "Marais & Barker\npreprint", fontsize=10.5, color=MUTED, ha="right", va="top", linespacing=1.05)
@@ -259,14 +258,14 @@ def fig_soot(A):
     ax.set_xlabel("Soot produced by methane rocket engines, grams per kg of propellant (unmeasured)"); ax.set_ylabel("Loss of global ozone column, %")
     be = run["breakeven_ei_2050"]
     title = "Ozone loss from launches depends on rocket soot emissions"
-    sub = (f"Ozone loss from launch soot in 2050 (%) against the soot produced per kilogram of propellant, using two published model fits (shaded "
-           f"range). In the 100GW-a-year case, soot alone removes 1% of global ozone at {be['1pct']:.1f}g/kg and 5% at {be['5pct']:.1f}g/kg. Lighter "
-           f"shading, above {sim:.1f}g/kg, marks more soot than published studies have simulated.")
+    sub = (f"Ozone loss from launch soot in 2050 (%) against the soot produced per kilogram of propellant, with the range (shading) between "
+           f"estimates based on two published studies. In the 100GW-a-year case, soot alone removes 1% of global ozone at {be['1pct']:.1f}g/kg and 5% at {be['5pct']:.1f}g/kg. Above "
+           f"{sim:.1f}g/kg, there is more soot than either study simulated.")
     cb.finish(fig, "07_soot_curve", title, sub, SRC + "; Maloney et al; Tsigaridis et al; Callsen et al; Marais and Barker; WMO")
     write_csv("07_soot_curve", hdr, list(zip(*rows)))
     cb.write_meta("07_soot_curve", title, "Loss of global ozone column in 2050, percent, by grams of soot per kg of propellant.",
                   "Carbon Brief analysis; Maloney et al. (2022); Tsigaridis et al. (2024); Callsen et al. (2026); Marais and Barker (2026); WMO (2026)",
-                  f"Lighter shading, above {sim:.1f}g/kg, marks launch soot of more than 100,000 tonnes a year, the largest amount in the published simulations used. An engine analysis prepared for SpaceX predicts no soot; no measurement exists. A chemistry-only model (Ma, 2025) finds a small ozone increase from methane-rocket soot.")
+                  f"Shading is the range between estimates based on Maloney et al. (2022) and Tsigaridis et al. (2024). Above {sim:.1f}g/kg, launch soot exceeds 100,000 tonnes a year, the largest amount either study simulated. An engine analysis prepared for SpaceX predicts no soot; no measurement exists. A chemistry-only model (Ma, 2025) finds a small ozone increase from methane-rocket soot.")
 
 
 # ------------------------------------------------------------------ 8-10. temperature
