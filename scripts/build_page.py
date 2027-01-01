@@ -78,6 +78,7 @@ V["table_forcing"] = table(("Radiative forcing from reentry particles in 2050, W
                            [("Compact particles",) + f3(RUN, "scat_lw_compact"), ("Open aggregates",) + f3(RUN, "scat_lw_open"),
                             ("Compact particles, a fifth of satellites reenter",) + f3(FIFTH, "scat_lw_compact"), ("Open aggregates, a fifth of satellites reenter",) + f3(FIFTH, "scat_lw_open")])
 be = RUN["breakeven_ei_2050"]; V["be1"], V["be2"], V["be5"] = r(be["1pct"], 1), r(be["2pct"], 1), r(be["5pct"], 1)
+V["soot_end"] = r(100.0 / RUN["soot_gg_per_unit_ei_2050"], 1)          # g/kg at which launch soot reaches 100 Gg a year
 V["D"] = "{} ({})".format(*rng(*RUN["series"]["D"][I50], 1))
 # ---------------------------------------------------------------- temperature
 j = T["years"].index(2100)

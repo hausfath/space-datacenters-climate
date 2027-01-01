@@ -181,7 +181,7 @@ No measurement of soot from a methane rocket engine has been published. Two rang
 - **Clean engines**, 0.02-0.6g per kg of propellant, running up to the value [Callsen et al. (2026)](https://link.springer.com/article/10.1007/s12567-026-00760-w) calculate for a methane engine with film cooling. This is the base case, because Raptor is a closed-cycle engine for which the only published analyses predict little or no soot.
 - **Higher soot**, 0.6-7.5g per kg, running up to the car-engine value adopted by Tsigaridis et al. (2024).
 
-Soot alone would remove 1% of global ozone in 2050 at 0.2g/kg, 2% at 0.5g/kg and 5% at 1.4g/kg.
+Soot alone would remove 1% of global ozone in 2050 at 0.2g/kg, 2% at 0.5g/kg and 5% at 1.4g/kg. The figure stops at 1.7g/kg, where launch soot reaches 100,000 tonnes a year, the largest amount in the simulations the fits are based on. The higher-soot range extends beyond that point, so most of its results are extrapolations.
 
 A chemistry-only model without the heating effect of soot ([Ma, 2025](https://hdl.handle.net/1721.1/162406)) finds a small ozone increase from methane-rocket soot, a tenth or less of these losses. It is not netted off.
 
