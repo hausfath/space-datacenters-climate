@@ -26,7 +26,7 @@ SUB = 8                      # sub-steps per year
 SOOT_TAU = 3.4               # yr; Maloney 2022 burden/emission at 100 Gg/yr (340/100)
 COLUMN_DU = 300.0
 ACID_MOL_PER_KG = 2.4        # mol H2SO4 to neutralise the basic oxides in 1 kg reentering (from the composition in aerosol/data)
-EI_BRANCHES = {"clean": (0.02, 0.6), "proxy": (0.6, 7.5)}      # g soot per kg propellant, log-uniform
+EI_BRANCHES = {"clean": (0.02, 0.6), "proxy": (0.6, round(P.MARAIS_BARKER_SOOT_G_PER_KG, 1))}      # g soot per kg propellant, log-uniform; top is 2.5 (Marais and Barker 2026 preprint)
 EI_REFS = {"Callsen closed-cycle nominal": 0.0, "Callsen film-cooling surrogate": 0.6, "automotive proxy": 5.0,
            "Tsigaridis 2024": 7.5, "Callsen gas-generator": 10.7}
 SOOT_FIT_MAX_GG = 100.0      # largest published soot run (Maloney 2022)
@@ -285,6 +285,11 @@ def main():
                 rec["breakeven_ei_2050"] = {f"{p}pct": round(breakeven_ei(o["soot_equiv"][i50], d["pick"], p), 2) for p in (1, 2, 5)}
                 rec["soot_gg_per_unit_ei_2050"] = round(float(np.median(o["soot_equiv"][i50])), 2)
                 rec["share_soot_beyond_fit_2050"] = {br: round(float(np.mean(o["soot_gg_" + br][i50] > SOOT_FIT_MAX_GG)), 2) for br in EI_BRANCHES}
+                # sensitivity: higher-soot range run up to the 7.5 g/kg assumed by Tsigaridis et al. 2024
+                lo, hi = EI_BRANCHES["proxy"][0], EI_REFS["Tsigaridis 2024"]; ei = np.exp(np.log(lo) + d["u_ei"] * (np.log(hi) - np.log(lo)))
+                wide = bc_ozone_du(o["soot_equiv"][i50] * ei, d["pick"]) / COLUMN_DU * 100
+                others = (1 + o["oz_total_acid_mid_proxy"][i50] / 100) / (1 + o["oz_soot_proxy"][i50] / 100)
+                rec["higher_soot_to_7p5_2050"] = dict(oz_soot=pct(wide), oz_total_acid_mid=pct(-(1 - others * (1 + wide / 100)) * 100))
                 rec["reentry_particles_x_anchor_2050"] = round(float(np.median(o["flux_strat"][i50]) * 1e3 / REENTRY_ANCHOR_GG))
                 res["runs"][key] = rec
                 if branch == "continue":

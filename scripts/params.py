@@ -88,7 +88,7 @@ REENTRY_SHARES = {"all": 1.0, "fifth": 0.2}
 # water of the Hunga eruption (10.1126/sciadv.adl2842; SECONDARY).
 WATER = dict(residence_yr=(2.0, 5.0), w_per_ppmv=(0.05, 0.24))
 # Soot per kg of propellant implied by Marais and Barker (2026 preprint, 10.22541/essoar.15011354/v1): 79,000 tonnes of soot from
-# 5,000 launches burning 6,350 tonnes of propellant each. Used only as the end point of the soot and ozone chart.
+# 5,000 launches burning 6,350 tonnes of propellant each. Top of the higher-soot range and end point of the soot and ozone chart.
 MARAIS_BARKER_SOOT_G_PER_KG = 79000.0 * 1000.0 / (5000 * 6350)
 STOP_YEAR = 2060
 YEARS = np.arange(2026, 2101)

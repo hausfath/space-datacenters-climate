@@ -66,17 +66,17 @@ Loss of the global ozone column in the 100GW-a-year case, in %. For comparison, 
 | Effect | Median | 5-95% range |
 |---|---|---|
 | Launch soot, clean engines | 0.7 | 0.2-2.4 |
-| Launch soot, higher soot | 6.9 | 2.6-17.3 |
+| Launch soot, higher soot | 4.5 | 2.3-8.1 |
 | Open particles if bare, central chemistry | 4.9 | 3.0-8.3 |
 | Open particles if bare, laboratory rate | 26.8 | 18.3-38.6 |
 | Bromine from electronics | 0.5 | 0.2-1.4 |
 | Nitrogen oxides from reentry | 0.3 | 0.1-1.0 |
 | **Combined, clean engines, compact particles** | 2.4 | 1.2-4.7 |
 | **Combined, clean engines, open particles** | 5.2 | 2.4-25.3 |
-| **Combined, higher soot, open particles** | 12.1 | 5.8-31.3 |
+| **Combined, higher soot, open particles** | 8.9 | 5.3-28.2 |
 | Combined, clean engines, open particles, a fifth of satellites reenter | 2.4 | 1.1-4.2 |
 
-These are extrapolations. The launch soot in the higher-soot case exceeds the largest published simulation (100,000 tonnes a year) in 58% of draws, the particle flux is about 130 times that in the largest published simulation of reentry alumina, and the particle surface area is about 15 times that in the geoengineering run it is scaled from.
+These are extrapolations. The launch soot in the higher-soot case exceeds the largest published simulation (100,000 tonnes a year) in 25% of draws, the particle flux is about 130 times that in the largest published simulation of reentry alumina, and the particle surface area is about 15 times that in the geoengineering run it is scaled from.
 
 ![Ozone loss](docs/figures/06_ozone.png)
 
@@ -94,8 +94,8 @@ These are extrapolations. The launch soot in the higher-soot case exceeds the la
 | Orbit, greenhouse gases only | +0.008 | +0.006 to +0.011 |
 | **Orbit, all effects, clean engines, compact particles** | −0.18 | −0.38 to −0.08 |
 | **Orbit, all effects, clean engines, open particles** | +0.02 | −0.03 to +0.10 |
-| Orbit, all effects, higher soot, compact particles | −0.25 | −0.57 to −0.09 |
-| Orbit, all effects, higher soot, open particles | −0.02 | −0.30 to +0.10 |
+| Orbit, all effects, higher soot, compact particles | −0.22 | −0.43 to −0.09 |
+| Orbit, all effects, higher soot, open particles | 0.00 | −0.13 to +0.09 |
 | Orbit, all effects, clean engines, compact particles, a fifth of satellites reenter | −0.03 | −0.08 to 0.00 |
 | Orbit, all effects, clean engines, compact particles, launches stop in 2060 | −0.01 | −0.04 to 0.00 |
 | Ground, all gas | +0.062 | +0.043 to +0.093 |
@@ -179,11 +179,11 @@ Soot emitted above 15km includes 50-65% of the booster's propellant burn (our es
 No measurement of soot from a methane rocket engine has been published. Two ranges are carried separately:
 
 - **Clean engines**, 0.02-0.6g per kg of propellant, running up to the value [Callsen et al. (2026)](https://link.springer.com/article/10.1007/s12567-026-00760-w) calculate for a methane engine with film cooling. This is the base case, because Raptor is a closed-cycle engine for which the only published analyses predict little or no soot.
-- **Higher soot**, 0.6-7.5g per kg, running up to the car-engine value adopted by Tsigaridis et al. (2024).
+- **Higher soot**, 0.6-2.5g per kg. The top is the value implied by a [preprint](https://doi.org/10.22541/essoar.15011354/v1) by Marais and Barker on SpaceX's proposal, which has 79,000 tonnes of soot from 5,000 launches burning about 6,350 tonnes of propellant each (our division). This is an average over the whole flight, and the preprint has soot production rising with altitude, so the value in the stratosphere could be higher.
 
-Soot alone would remove 1% of global ozone in 2050 at 0.2g/kg, 2% at 0.5g/kg and 5% at 1.4g/kg. Above 1.7g/kg, launch soot passes 100,000 tonnes a year, the largest amount in the simulations the fits are based on, so losses are extrapolated (lighter shading in the figure). The higher-soot range extends beyond that point, and most of its results are extrapolations.
+Capping the range at 2.5g/kg is a judgment. Tsigaridis et al. (2024) assume 7.5g/kg, a quarter of the value commonly used for kerosene engines. Running the range up to 7.5g/kg instead, soot alone would remove 6.9% (2.6-17.3%) of global ozone in 2050 and the combined loss with open particles would be 12.1% (5.8-31.3%).
 
-The figure ends at 2.5g/kg. That is the value implied by a [preprint](https://doi.org/10.22541/essoar.15011354/v1) by Marais and Barker on SpaceX's proposal, which has 79,000 tonnes of soot from 5,000 launches burning about 6,350 tonnes of propellant each (our division).
+Soot alone would remove 1% of global ozone in 2050 at 0.2g/kg, 2% at 0.5g/kg and 5% at 1.4g/kg. Above 1.7g/kg, launch soot passes 100,000 tonnes a year, the largest amount in the simulations the fits are based on, so losses are extrapolated (lighter shading in the figure). This applies to 25% of draws in the higher-soot range.
 
 A chemistry-only model without the heating effect of soot ([Ma, 2025](https://hdl.handle.net/1721.1/162406)) finds a small ozone increase from methane-rocket soot, a tenth or less of these losses. It is not netted off.
 
