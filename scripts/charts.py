@@ -72,7 +72,7 @@ def fig_scale(S):
         ax.axhline(v, color=GREY, lw=1.4, ls=(0, (4, 3))); ax.text(2026.5, v + 8, t, color=MUTED, fontsize=11, va="bottom")
     ax.set_xlim(2026, 2075); ax.set_ylim(0, 560); ax.set_ylabel("Orbital data center capacity, GW of IT load")
     peak = max(out[0][2]); ratio = peak / GLOBAL_DC_GW_2024
-    title = f"SpaceX's goal is {WORDS.get(round(ratio), round(ratio))} times today's global data center capacity"
+    title = f"SpaceX's goal is {WORDS.get(round(ratio), round(ratio))} times 2024's global data center capacity"
     sub = (f"Orbital computing capacity (gigawatts) if SpaceX launched 100GW a year from 2040, with each satellite replaced after five years. "
            f"The build-up follows the milestone schedule in its FCC filing. Dashed lines show data center capacity on the ground.")
     cb.finish(fig, "01_scale", title, sub, "SpaceX filings and statements; FCC; IEA; " + SRC)
