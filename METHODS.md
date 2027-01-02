@@ -33,6 +33,8 @@ For hardware built in 2045, the first full year of a 500GW fleet. Emissions per 
 | Low-carbon grid, as in France today | 66 | 52-81 |
 | Nuclear | 27 | 19-34 |
 
+The range drawn on the orbital bar in the chart runs from the low end of the 10kg/kW case to the high end of the 19kg/kW case, so it is wider than the 5-95% range for the central design mass.
+
 Of the orbital total, launch accounts for about 38gCO2e/kWh, satellite manufacturing 24 and the computing hardware 11. The orbital figure is lower than solar and batteries with 10% gas backup in 84% of draws, lower than wind and solar with the same backup in 54% and lower than the low-carbon grid in 32%.
 
 ![Lifecycle emissions](docs/figures/03_lifecycle.png)
@@ -44,6 +46,8 @@ One change at a time, in gCO2e/kWh.
 | Change | Median | 5-95% range |
 |---|---|---|
 | **Central case** | 74 | 52-110 |
+| Satellites last 3 years (5 in the central case, 3-8 sampled) | 129 | 109-160 |
+| Satellites last 8 years | 48 | 41-60 |
 | Satellites at the 4,000kg limit (23kg/kW) | 105 | 73-158 |
 | Half the fleet in 30-degree orbits, satellites at the 4,000kg limit | 92 | 66-134 |
 | Half the fleet in 30-degree orbits, 15-25kg/kW heavier | 109 | 78-161 |
@@ -105,13 +109,37 @@ These are extrapolations. The launch soot in the higher-soot case exceeds the la
 
 ![Net temperature effect](docs/figures/09_temperature_net.png)
 
+## Other figures quoted in the article
+
+These follow from the results and inputs on this page, or from the sources linked.
+
+| Figure | Value | How it is derived |
+|---|---|---|
+| Fleet against existing data centers | 5 times 2024 capacity, 2.2 times 2030 | 500GW against around 100GW installed in 2024 and 225GW in 2030, in the base case of the [IEA's Energy and AI report](https://www.iea.org/reports/energy-and-ai). The IEA figures include cooling and other equipment and ours do not, so the like-for-like ratio is higher |
+| Satellites in a 500GW fleet | 2.9m | 175kW average load each |
+| Launch rate | 56 a day, one every 26 minutes | 20,500 launches a year |
+| Methane burned by rockets | 23m tonnes a year | 1,130 tonnes per launch |
+| Annual output of a solar panel in orbit | 5.4 times one on the ground | 7,300kWh per kW in orbit (1.2kW of panel per kW of load, running all year) against 1,360kWh on the ground. Counting only the 85% of computing assumed to be delivered, 4.6 times |
+| Eclipses in dawn-dusk orbits | Up to 23 minutes per orbit | They occur around one solstice each year, on about 100 days at 500km and 60 days at 1,002km (our calculation) |
+| Emissions in 2050 from a 500GW fleet, MtCO2e | Orbit 290; gas 2,230; decarbonizing mix 720; solar and batteries with 10% gas backup 350; low-carbon grid 240 | Medians. Gas is 7.7 times orbit |
+| Debris against natural meteoric material | About 70 to 440 times | 1.3m tonnes a year against 20,000 (the upper end of the range quoted in [Maloney et al., 2025](https://doi.org/10.1029/2024JD042442)) and 3,000 (our estimate of the share that vaporizes, from the total in [Carrillo-Sánchez et al., 2020](https://doi.org/10.1016/j.icarus.2019.113395)) |
+| Aluminum against the natural input | About 27,000 times (21,000-30,000) | About 540,000 tonnes of aluminum vaporized and oxidized a year, against about 20 tonnes from meteoroids in [Murphy et al. (2023)](https://doi.org/10.1073/pnas.2313374120) |
+| Surface area of open against compact particles | 23 times | Ratio of medians in 2050 |
+| Soot-only ozone loss at 2.5g/kg | 7-9% | Fits to Maloney et al. (2022) and Tsigaridis et al. (2024) |
+| Persistence of soot-only ozone loss | 4.6% in 2060; if launches stop in that year, 1.1% in 2065 and 0.3% in 2070 | Median of the higher-soot case. At a constant launch rate the loss levels off and does not accumulate |
+| Launch rate against published simulations | 2.1 times the largest | 10,000 methane rocket launches a year in Tsigaridis et al. (2024) |
+| Cooling from compact particles alone | 0.11°C in 2050, 0.18°C in 2100 | Medians. The 2100 value is 23 times the warming from the fleet's greenhouse gases |
+| Water vapor emitted above 15km | 36m tonnes a year | Equal to the 146m tonnes from the 2022 Hunga eruption ([Millán et al., 2022](https://doi.org/10.1029/2022GL099381)) about every 4 years |
+
+Near-global ozone is [projected](https://ozone.unep.org/sites/default/files/2026-10/OA2026ExecSummary.pdf) to return to 1980 values around 2040 as chlorine declines, without any contribution from orbital data centers.
+
 ## Deployment scenario
 
 Deployment follows the milestones in the [Federal Communications Commission's order](https://docs.fcc.gov/public/attachments/DA-26-1273A1.txt) of 25 November 2026: a first satellite by 2033, 10% of the constellation by 2035, 50% by 2038 and all of it by 2040. From 2040 the scenario launches 100GW of computing capacity a year, the goal stated in SpaceX's [prospectus](https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm). Each satellite is retired after five years (range 3-8), which is the design life in SpaceX's application as [reported](https://tech.yahoo.com/science/articles/spacexs-orbiting-data-centers-could-163711476.html) by PCMag. This gives a 500GW fleet, 1.3m tonnes launched and 20,500 launches a year.
 
 | Input | Central | Range | Basis |
 |---|---|---|---|
-| Satellite mass, kg per kW of average computing load | 13.3 | 10 and 19 as alternatives | "75 kW / ton" on SpaceX's [AI1 page](https://www.spacex.com/spacexsi/starmind), taken on the 175kW average load. 10 is the prospectus target; 19 takes 75kW per tonne on the 250kW peak load |
+| Satellite mass, kg per kW of average computing load | 13.3 | 10 and 19 as alternatives | "75 kW / ton" on SpaceX's [AI1 page](https://www.spacex.com/spacexsi/starmind), taken on the 175kW average load, with "ton" read as a metric tonne. 10 is the prospectus target; 19 takes 75kW per tonne on the 250kW peak load |
 | Satellite life, years | 5 | 3-8 | Central value from SpaceX's application; range is an assumption |
 | Share of rated computing delivered | 85% | 75-92% | Assumption, to allow for failures in a fleet that cannot be serviced |
 | Orbit | All dawn-dusk sun-synchronous | Half in 30-degree orbits as a sensitivity | The more favorable case for orbital computing |
@@ -197,9 +225,9 @@ Two shapes are treated as alternatives: compact particles, which scatter sunligh
 
 ![Particle forcing](docs/figures/05_particle_forcing.png)
 
-**Surface chemistry.** Ozone loss on bare particle surfaces is scaled with surface area from the same study, using its central chemistry (1.3% at its reference area) or its upper limit based on the laboratory reaction rate of [Molina et al. (1997)](https://doi.org/10.1029/97GL01560) (9%), with equal probability.
+**Surface chemistry.** Ozone loss on bare particle surfaces is scaled with surface area from the same study, using its central chemistry (1.3% at its reference area) or its upper limit based on the laboratory reaction rate of [Molina et al. (1997)](https://doi.org/10.1029/97GL01560) (9%), with equal probability. The laboratory rate is treated as an upper limit because, according to [Vattioni et al. (2023)](https://doi.org/10.1029/2023GL105889), it was measured with more than ten times the hydrogen chloride found in the stratosphere today. We have not checked this against the full text of the original paper.
 
-**Acid coating.** The bare share of particle surface is one minus the ratio of the available acid film to a threshold of 0.5-5nm. The film is the stratospheric sulfur supply of 64,000-181,000 tonnes a year ([Kremser et al., 2016](https://doi.org/10.1002/2015RG000511)) spread over each year's new particle surface, less an uncertain share (0-100%) of the acid needed to neutralize metal oxides. Coated surfaces are given a loss of 0.5-5% at 16 times the reference area. That loss and the film threshold are our judgment, informed by [Weisenstein et al. (2015)](https://doi.org/10.5194/acp-15-11835-2015), and have not been calculated. They set most of the low end of the combined range.
+**Acid coating.** The bare share of particle surface is one minus the ratio of the available acid film to a threshold of 0.5-5nm. The film is the stratospheric sulfur supply of 64,000-181,000 tonnes a year ([Kremser et al., 2016](https://doi.org/10.1002/2015RG000511)) spread over each year's new particle surface, less an uncertain share (0-100%) of the acid needed to neutralize metal oxides. At present acid levels, particles are partly or fully covered within a few weeks ([Vattioni et al., 2023](https://doi.org/10.1029/2023GL105889)). Coated surfaces are given a loss of 0.5-5% at 16 times the reference area. That loss and the film threshold are our judgment, informed by [Weisenstein et al. (2015)](https://doi.org/10.5194/acp-15-11835-2015), and have not been calculated. They set most of the low end of the combined range.
 
 **Other routes.** Nitrogen oxides from reentry cause a loss of 0.5-3 thousandths of a Dobson unit per thousand tonnes a year, centered on [Larson et al. (2017)](https://doi.org/10.1002/2016EF000399). Bromine is scaled from the amount added to the stratosphere, with each bromine atom counted as 60 chlorine atoms. Heating by absorbing reentry particles is left out of the ozone results because its sign is uncertain.
 
@@ -232,6 +260,7 @@ Two shapes are treated as alternatives: compact particles, which scatter sunligh
 Temperature uses [FaIR](https://docs.fairmodel.net/) v2.2.4 with the [fair-calibrate](https://doi.org/10.5194/gmd-17-8569-2024) v1.6.0 ensemble (841 members) on the CMIP7 "medium" scenario. Each result is the difference from the same background run, member by member, so it is a change against a world with no such data centers and not a change since pre-industrial times.
 
 - CO2 and methane are added as emissions.
+- The all-gas case, in temperature and in annual emissions, assumes efficient combined-cycle plants. On-site turbines and engines would emit about 50% more.
 - Scattering and infrared forcing from reentry particles is applied directly.
 - Soot and absorbing particles are applied as a surface-equivalent forcing. For each member, the low end reproduces at equilibrium the surface cooling of 0.19°C at 100,000 tonnes of soot a year in Maloney et al. (2022), and the high end is a slight warming.
 - For the low-carbon grid and for solar with gas backup, all emissions are treated as CO2.

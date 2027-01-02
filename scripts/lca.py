@@ -60,6 +60,15 @@ def eclipse_minutes(alt_km, tilt=23.44):
     return float(np.arccos(min(x, 1.0)) / np.pi * 2 * np.pi / n / 60.0)
 
 
+def eclipse_days(h_km):
+    """Days a year on which a dawn-dusk sun-synchronous orbit enters Earth's shadow (circular orbit, mean sun)."""
+    re, mu, j2, ob = 6378.137, 398600.44, 1.08263e-3, np.radians(23.44); a = re + h_km
+    inc = np.arccos(-(2 * np.pi / (365.2422 * 86400)) / (1.5 * np.sqrt(mu / a**3) * j2 * (re / a) ** 2))
+    lon = 2 * np.pi * np.arange(365) / 365.2422; dec = np.arcsin(np.sin(ob) * np.sin(lon)); ra = np.arctan2(np.cos(ob) * np.sin(lon), np.cos(lon))
+    beta = np.arcsin(np.cos(dec) * np.sin(inc) * np.sin(lon + np.pi / 2 - ra) + np.sin(dec) * np.cos(inc))
+    return int(np.sum(np.abs(beta) < np.arcsin(re / a)))
+
+
 def tri(rng, lo, mode, hi, n=None):
     lo, hi = min(lo, hi), max(lo, hi)
     return rng.triangular(lo, mode, hi, N if n is None else n)
@@ -166,6 +175,7 @@ SENS = {"headline": {},
         "half in 30-degree shells, with eclipse penalty": dict(sso_share=0.5),
         "half in 30-degree shells, no eclipse penalty": dict(sso_share=0.5, eclipse=False),
         "hardware built in 2040": dict(year=2040), "hardware built in 2050": dict(year=2050),
+        "satellites last 3 years": dict(life=3), "satellites last 8 years": dict(life=8),
         "half in 30-degree shells, 4,000 kg satellite cap": dict(sso_share=0.5, extra30=P.MAX_SAT_KG / P.AI1_KW_AVG - MC["company_design"]),
         "satellites at the 4,000 kg cap": dict(mass_override=P.MAX_SAT_KG / P.AI1_KW_AVG),
         "solar in 2050 at 300 kgCO2e/kW": dict(pv_2050=300.0),

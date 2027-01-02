@@ -14,6 +14,7 @@ import params as P, lca as L, scenario as S
 load = lambda f: json.load(open(os.path.join(ROOT, "data", f)))
 LCA, SENS, A, HO = load("lca_results.json"), load("lca_sensitivities.json"), load("atmos_results.json"), load("holdouts.json")
 T = load(f"temperature_100GW_per_year_{P.CENTRAL_MASS_CASE}.json")
+DC_GW = (100.0, 225.0)          # installed data center capacity in 2024 and in 2030 (base case): IEA, Energy and AI (2025)
 RUN = A["runs"][f"100GW_per_year|{P.CENTRAL_MASS_CASE}|continue"]; FIFTH = A["runs"][f"100GW_per_year|{P.CENTRAL_MASS_CASE}|continue|reentry_fifth"]
 I50 = A["years"].index(2050)
 
@@ -47,7 +48,8 @@ parts = sp[L.HEADLINE]["parts"]
 V["part_launch"] = r(sum(v for k, v in parts.items() if k.startswith("launch"))); V["part_mfg"] = r(sum(v for k, v in parts.items() if k.startswith("mfg"))); V["part_it"] = r(parts["it"])
 V["p_backup"] = r(100 * firm["solar, 90% clean, gas backup"]["p_orbit_below"]); V["p_wind"] = r(100 * firm["wind and solar, 90% clean, gas backup"]["p_orbit_below"])
 V["p_grid"] = r(100 * sp[L.HEADLINE]["p_below"]["Low-carbon grid"])
-NAMES = [("headline", "**Central case**"), ("satellites at the 4,000 kg cap", "Satellites at the 4,000kg limit (23kg/kW)"),
+NAMES = [("headline", "**Central case**"), ("satellites last 3 years", "Satellites last 3 years (5 in the central case, 3-8 sampled)"), ("satellites last 8 years", "Satellites last 8 years"),
+         ("satellites at the 4,000 kg cap", "Satellites at the 4,000kg limit (23kg/kW)"),
          ("half in 30-degree shells, 4,000 kg satellite cap", "Half the fleet in 30-degree orbits, satellites at the 4,000kg limit"),
          ("half in 30-degree shells, with eclipse penalty", "Half the fleet in 30-degree orbits, 15-25kg/kW heavier"),
          ("100 t delivered per launch (SpaceX design claim)", "100 tonnes delivered per launch"),
@@ -93,6 +95,33 @@ V["table_temp"] = table(("Change in global average surface temperature in 2100 a
 V["n_fair"] = str(T["n"]); wv = RUN["water_vapour_2050"]["ppmv"]; V["wv_ppm"] = rng(wv[0], wv[1], wv[2], 2)[1]; V["wv_t"] = temp("water_vapour", 2)[1].replace("+", "")
 s = HO["soot"]["fit_low_two"]; V["ho_pred"], V["ho_pub"], V["ho_err"] = r(s["predicted_100"]), r(s["published_100"]), r(s["error_pct"])
 lf = HO["surface_like_for_like"]; V["ho_s1"] = "-".join(r(x, 1) for x in lf[0]["predicted_pct"]); V["ho_s2"] = "{}-{}".format(r(min(x["predicted_pct"][0] for x in lf[1:]), 1), r(max(x["predicted_pct"][1] for x in lf[1:]), 1))
+
+
+# ---------------------------------------------------------------- figures quoted in the article
+import csv
+ser = RUN["series"]; m50 = T["years"].index(2050); yi = A["years"].index; near = lambda x, n: r(round(float(x), n))
+STOP = A["runs"][f"100GW_per_year|{P.CENTRAL_MASS_CASE}|stop"]["series"]
+V["day"], V["mins"] = r(float(sc["launches"][i]) / 365.25), r(365.25 * 1440 / float(sc["launches"][i]))
+V["ch4_mt"] = r(float(sc["launches"][i]) * P.CH4_T / 1e6)
+V["n_sats"], V["fleet_x"], V["fleet_x30"] = r(500.0 / P.AI1_KW_AVG, 1), r(500 / DC_GW[0]), r(500 / DC_GW[1], 1)
+V["dc24"], V["dc30"] = r(DC_GW[0]), r(DC_GW[1])
+pvg, orb = P.PV_GROUND_KWH_PER_KW / 30.0, L.H / P.ARRAY_RATIO[1]
+V["pv_ground"], V["pv_orbit"], V["pv_x"], V["pv_x_low"] = near(pvg, -1), near(orb, -2), r(orb / pvg, 1), r(0.85 * orb / pvg, 1)
+V["ecl_days_500"], V["ecl_days_1002"] = near(L.eclipse_days(500), -1), near(L.eclipse_days(1002), -1)
+k50 = T["emission_years"].index(2050); em = {k: 1e3 * v["co2_gt"][k50] + 29.8 * v["ch4_mt"][k50] for k, v in T["emissions"].items()}
+for k, n in (("orbit_ghg", "em_orbit"), ("ground_gas", "em_gas"), ("ground_mix", "em_mix"), ("ground_backup", "em_backup"), ("ground_grid", "em_grid")): V[n] = near(em[k], -1)
+V["em_ratio"] = r(em["ground_gas"] / em["orbit_ghg"], 1)
+comp = {(x["kind"], x["item"]): x for x in csv.DictReader(open(os.path.join(ROOT, "aerosol", "data", "composition.csv")))}
+debris_t = float(sc["sat_reentry_mt"][i]) * 1e6
+al = [debris_t * float(comp[("product_kg_per_kg_reentering", "Al2O3")][q]) * 2 * 26.98 / 101.96 for q in ("low", "central", "high")]      # t Al vaporized and oxidized a year
+V["al_t"] = near(al[1], -4); V["al_x"], V["al_x_lo"], V["al_x_hi"] = (near(x / 20.0, -3) for x in (al[1], al[0], al[2]))
+V["met_lo"], V["met_hi"] = near(debris_t / 20000, -1), near(debris_t / 3000, -1)
+V["shape_x"] = r(ser["area_ratio"][I50][1] / ser["area_ratio_compact"][I50][1])
+V["soot_hi"] = "{}-{}%".format(*(r(float(x)) for x in list(csv.reader(open(os.path.join(ROOT, "charts", "07_soot_curve.csv"))))[-1][1:3]))
+V["soot_60"], V["soot_65"], V["soot_70"] = r(-ser["oz_soot_proxy"][yi(2060)][1], 1), r(-STOP["oz_soot_proxy"][yi(2065)][1], 1), r(-STOP["oz_soot_proxy"][yi(2070)][1], 1)
+V["launch_x"] = r(float(sc["launches"][i]) / 10000, 1)
+t50 = T["delta"]["particles_compact"]["p50"]; V["cool50"], V["cool2100"] = r(-t50[m50], 2), r(-t50[j], 2); V["cool_x"] = r(-t50[j] / T["delta"]["orbit_ghg"]["p50"][j])
+V["wv_mt"] = r(RUN["water_vapour_2050"]["emis"][1]); V["wv_years"] = r(146 / RUN["water_vapour_2050"]["emis"][1])
 
 
 # ---------------------------------------------------------------- render
